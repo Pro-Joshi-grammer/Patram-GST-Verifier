@@ -1,0 +1,8 @@
+.env*
+.venv/
+__pycache__/
+*.pyc
+.modal*
+evaluation/checkpoints/
+evaluation/images/
+evaluation/GST221_Final_Results.zip
